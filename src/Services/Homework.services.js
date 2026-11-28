@@ -9,6 +9,38 @@ export const getAll = async () => {
     }
 }
 
+export const getAllPending = async () => {
+    try {
+        return await homeworkDao.getAllPending();
+    } catch (error) {
+        console.log(error);
+    }
+}
+
+export const getAllFinish = async () => {
+    try {
+        return await homeworkDao.getAllFinish();
+    } catch (error) {
+        console.log(error);
+    }
+}
+
+export const getAllUnassigned = async () => {
+    try {
+        return await homeworkDao.getAllUnassigned();
+    } catch (error) {
+        console.log(error);
+    }
+}
+
+
+
+
+
+
+
+
+
 export const getByID = async (Id) => {
     try {
         return await homeworkDao.getByID(Id);

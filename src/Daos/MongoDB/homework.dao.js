@@ -38,15 +38,6 @@ export default class homeworkMongoDB {
         }
     }
 
-
-
-
-
-
-
-
-
-
     async getByID(Id) {
         try {
             const response = await HomeworkModel.findById(Id);

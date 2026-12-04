@@ -27,15 +27,6 @@ export const getAllFinish =  async (req, res, next) => {
     }
 };
 
-export const getAllUnassigned =  async (req, res, next) => {
-    try {
-        const response = await services.getAllUnassigned();
-        res.json(response);
-    } catch (error) {
-        console.log(error);
-    }
-};
-
 export const getByID = async (req, res, next) => {
     try {
         const {Id} =  req.params;

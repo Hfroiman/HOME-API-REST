@@ -28,16 +28,6 @@ export default class homeworkMongoDB {
         }
     }
 
-
-    async getAllUnassigned() {
-        try {
-            const response = await HomeworkPendingModel.find({ state: { $eq: "Sin asignar" } });
-            return response;
-        } catch (error) {
-            console.log(error);
-        }
-    }
-
     async getByID(Id) {
         try {
             const response = await HomeworkPendingModel.findById(Id);

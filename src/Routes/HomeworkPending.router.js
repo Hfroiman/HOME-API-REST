@@ -6,8 +6,6 @@ const router = Router();
 router.get('/', Controller.getAll);
 router.get('/TareasPendientes', Controller.getAllPending);
 router.get('/TareasFinalizadas', Controller.getAllFinish);
-router.get('/TareasSinAsignar', Controller.getAllUnassigned);
-
 
 router.get('/:Id', Controller.getByID);
 router.post('/', Controller.create);

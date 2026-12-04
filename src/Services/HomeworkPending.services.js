@@ -25,14 +25,6 @@ export const getAllFinish = async () => {
     }
 }
 
-export const getAllUnassigned = async () => {
-    try {
-        return await homeworkDao.getAllUnassigned();
-    } catch (error) {
-        console.log(error);
-    }
-}
-
 export const getByID = async (Id) => {
     try {
         return await homeworkDao.getByID(Id);

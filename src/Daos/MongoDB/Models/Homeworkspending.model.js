@@ -2,6 +2,7 @@ import { model, Schema } from "mongoose";
 
 const HomeworkPendingSchema = new Schema ({
     date:{type:Date, default:Date.now},
+    state:{type:String, default:'Pendiente', enum: ["Pendiente", "Finalizada"]},
     HomeWorks:[
         {
             type:Schema.Types.ObjectId,

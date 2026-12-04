@@ -9,32 +9,6 @@ export const getAll =  async (req, res, next) => {
     }
 };
 
-export const getAllPending =  async (req, res, next) => {
-    try {
-        const response = await services.getAllPending();
-        res.json(response);
-    } catch (error) {
-        console.log(error);
-    }
-};
-
-export const getAllFinish =  async (req, res, next) => {
-    try {
-        const response = await services.getAllFinish();
-        res.json(response);
-    } catch (error) {
-        console.log(error);
-    }
-};
-
-export const getAllUnassigned =  async (req, res, next) => {
-    try {
-        const response = await services.getAllUnassigned();
-        res.json(response);
-    } catch (error) {
-        console.log(error);
-    }
-};
 
 export const getByID = async (req, res, next) => {
     try {

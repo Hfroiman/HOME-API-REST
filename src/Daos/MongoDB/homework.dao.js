@@ -10,34 +10,6 @@ export default class homeworkMongoDB {
         }
     }
 
-    async getAllPending() {
-        try {
-            const response = await HomeworkModel.find({ state: { $eq: "Pendiente" } });
-            return response;
-        } catch (error) {
-            console.log(error);
-        }
-    }
-
-    async getAllFinish() {
-        try {
-            const response = await HomeworkModel.find({ state: { $eq: "Finalizada" } });
-            return response;
-        } catch (error) {
-            console.log(error);
-        }
-    }
-
-
-    async getAllUnassigned() {
-        try {
-            const response = await HomeworkModel.find({ state: { $eq: "Sin asignar" } });
-            return response;
-        } catch (error) {
-            console.log(error);
-        }
-    }
-
     async getByID(Id) {
         try {
             const response = await HomeworkModel.findById(Id);

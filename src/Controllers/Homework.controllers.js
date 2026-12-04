@@ -36,20 +36,6 @@ export const getAllUnassigned =  async (req, res, next) => {
     }
 };
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 export const getByID = async (req, res, next) => {
     try {
         const {Id} =  req.params;

@@ -33,14 +33,6 @@ export const getAllUnassigned = async () => {
     }
 }
 
-
-
-
-
-
-
-
-
 export const getByID = async (Id) => {
     try {
         return await homeworkDao.getByID(Id);

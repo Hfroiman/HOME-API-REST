@@ -3,7 +3,7 @@ import { HomeworkPendingModel } from './Models/Homeworkspending.model.js'
 export default class homeworkMongoDB {
     async getAll() {
         try {
-            const response = await HomeworkPendingModel.find({});
+            const response = await HomeworkPendingModel.find({}).populate("HomeWorks").populate("User");
             return response;
         } catch (error) {
             console.log(error);
@@ -12,7 +12,7 @@ export default class homeworkMongoDB {
 
     async getAllPending() {
         try {
-            const response = await HomeworkPendingModel.find({ state: { $eq: "Pendiente" } });
+            const response = await HomeworkPendingModel.find({ state: {$ne: "Finalizada"} }).populate("HomeWorks").populate("User");
             return response;
         } catch (error) {
             console.log(error);
@@ -21,7 +21,7 @@ export default class homeworkMongoDB {
 
     async getAllFinish() {
         try {
-            const response = await HomeworkPendingModel.find({ state: { $eq: "Finalizada" } });
+            const response = await HomeworkPendingModel.find({ state: { $eq: "Finalizada" } }).populate("HomeWorks").populate("User");
             return response;
         } catch (error) {
             console.log(error);
@@ -30,7 +30,7 @@ export default class homeworkMongoDB {
 
     async getByID(Id) {
         try {
-            const response = await HomeworkPendingModel.findById(Id);
+            const response = await HomeworkPendingModel.findById(Id).populate("HomeWorks").populate("User");
             return response;
         } catch (error) {
             console.log(error);

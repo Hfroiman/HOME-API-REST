@@ -5,4 +5,4 @@ const HomeworkSchema = new Schema ({
     points:{type:Number, required:true}
 });
 
-export const HomeworkModel = model('homework', HomeworkSchema);
+export const HomeworkModel = model('homeworks', HomeworkSchema);
